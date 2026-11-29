@@ -8,13 +8,10 @@ var sortArrayByParity = function(nums) {
     while(right<nums.length){
         if(nums[right] % 2 === 0){
             [nums[left],nums[right]] = [nums[right],nums[left]];
-            right = left+1;
             left++;
-            
         }
-        else{
-            right++;
-        }
+        right++;
+        
     }
     return nums;
 };
