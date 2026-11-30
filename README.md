@@ -32,6 +32,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0912-sort-an-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0912-sort-an-array/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1051-height-checker](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1051-height-checker/) | Easy |
+| [1122-relative-sort-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1122-relative-sort-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -53,6 +54,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0451-sort-characters-by-frequency](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0525-contiguous-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [1122-relative-sort-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1122-relative-sort-array/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -71,6 +73,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0912-sort-an-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0912-sort-an-array/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1051-height-checker](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1051-height-checker/) | Easy |
+| [1122-relative-sort-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1122-relative-sort-array/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -152,6 +155,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0056-merge-intervals/) | Medium |
+| [1122-relative-sort-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1122-relative-sort-array/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -220,8 +224,10 @@ My daily LeetCode problem-solving journey using JavaScript
 | ------- | ------- |
 | [0912-sort-an-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0912-sort-an-array/) | Medium |
 | [1051-height-checker](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1051-height-checker/) | Easy |
+| [1122-relative-sort-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1122-relative-sort-array/) | Easy |
 ## Bubble Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1051-height-checker](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1051-height-checker/) | Easy |
+| [1122-relative-sort-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1122-relative-sort-array/) | Easy |
 <!---LeetCode Topics End-->
