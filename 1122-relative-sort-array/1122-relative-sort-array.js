@@ -12,12 +12,11 @@ var relativeSortArray = function(arr1, arr2) {
         map.set(no,(map.get(no)||0)+1)
     }
     for(let no of arr2){
-        if(map.has(no)){
             for(let i=0;i<map.get(no);i++){
                 result.push(no)
             }
             map.delete(no);
-        }
+        
     }
     let remaining = [...map.keys()].sort((a,b)=>a-b)
     for(let no of remaining){
