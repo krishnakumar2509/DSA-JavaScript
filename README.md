@@ -34,6 +34,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [1051-height-checker](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1051-height-checker/) | Easy |
 | [1122-relative-sort-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1122-relative-sort-array/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
+| [1637-widest-vertical-area-between-two-points-containing-no-points](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1637-widest-vertical-area-between-two-points-containing-no-points/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -76,6 +77,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [1051-height-checker](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1051-height-checker/) | Easy |
 | [1122-relative-sort-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1122-relative-sort-array/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
+| [1637-widest-vertical-area-between-two-points-containing-no-points](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1637-widest-vertical-area-between-two-points-containing-no-points/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
