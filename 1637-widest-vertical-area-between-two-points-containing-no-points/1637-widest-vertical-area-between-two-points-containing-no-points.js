@@ -4,9 +4,13 @@
  */
 var maxWidthOfVerticalArea = function(points) {
     let maxWidth = 0;
-    points.sort((a,b) => a[0] - b[0])
-    for(let i = 1; i<points.length; i++){
-        let curWidth = points[i][0] - points[i-1][0];
+    let x = new Array();
+    for(let i=0; i<points.length; i++){
+        x[i] = points[i][0];
+    }
+    x.sort((a,b) => a - b)
+    for(let i = 1; i< x.length; i++){
+        let curWidth = x[i] - x[i-1];
         maxWidth = Math.max(maxWidth,curWidth)
     }
     return maxWidth;
