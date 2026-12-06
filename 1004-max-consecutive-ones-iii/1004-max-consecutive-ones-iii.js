@@ -10,9 +10,7 @@ var longestOnes = function(nums, k) {
     for(let end=0; end<nums.length; end++){
         if(nums[end] === 0) zeroCount++;
         while(zeroCount > k){
-            if(nums[start] === 0){
-                zeroCount--;
-            }
+            if(nums[start] === 0) zeroCount--;
             start++;
         }
         maxCount = Math.max(maxCount,end - start + 1)
