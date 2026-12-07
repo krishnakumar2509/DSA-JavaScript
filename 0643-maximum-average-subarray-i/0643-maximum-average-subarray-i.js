@@ -8,11 +8,11 @@ var findMaxAverage = function(nums, k) {
     for(let i=0; i<k; i++){
         sum+=nums[i];
     }
-    let avg = sum/k;
+    let avg = sum;
     for(let i=k; i<nums.length; i++){
         sum+=nums[i] - nums[i - k];
-        let curAvg = sum/k;
+        let curAvg = sum;
         avg = Math.max(avg,curAvg);
     }
-    return avg;
+    return avg/k;
 };
