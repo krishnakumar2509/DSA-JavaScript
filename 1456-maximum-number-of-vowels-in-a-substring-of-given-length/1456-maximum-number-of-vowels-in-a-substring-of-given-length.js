@@ -4,20 +4,20 @@
  * @return {number}
  */
 var maxVowels = function(s, k) {
-    let vowels = new Set(['a','e','i','o','u']);
-    let count = 0
+    let isVowel = c => 'aeiou'.includes(c);
+    let count = 0;
     for(let i=0; i<k; i++){
-        if(vowels.has(s[i])){
+        if(isVowel(s[i])){
             count++;
         }
     }
     let curCount = count;
     for(let i=k; i<s.length; i++){
         
-        if(vowels.has(s[i])){
+        if(isVowel(s[i])){
             curCount++;
         }
-         if(vowels.has(s[i-k])){
+         if(isVowel(s[i-k])){
             curCount--;
         }
         count = Math.max(count,curCount);
