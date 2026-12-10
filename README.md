@@ -32,6 +32,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0724-find-pivot-index](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0724-find-pivot-index/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0912-sort-an-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0912-sort-an-array/) | Medium |
+| [0930-binary-subarrays-with-sum](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0977-squares-of-a-sorted-array/) | Easy |
@@ -70,6 +71,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0451-sort-characters-by-frequency](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0525-contiguous-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0930-binary-subarrays-with-sum](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [1122-relative-sort-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1122-relative-sort-array/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1207-unique-number-of-occurrences/) | Easy |
@@ -190,6 +192,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0209-minimum-size-subarray-sum](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0643-maximum-average-subarray-i/) | Easy |
+| [0930-binary-subarrays-with-sum](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 ## Queue
@@ -258,6 +261,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0525-contiguous-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0724-find-pivot-index](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0724-find-pivot-index/) | Easy |
+| [0930-binary-subarrays-with-sum](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 ## Merge Sort
