@@ -7,6 +7,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0001-two-sum/) | Easy |
+| [0011-container-with-most-water](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0011-container-with-most-water/) | Medium |
 | [0014-longest-common-prefix](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0014-longest-common-prefix/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0036-valid-sudoku](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0036-valid-sudoku/) | Medium |
@@ -154,6 +155,7 @@ My daily LeetCode problem-solving journey using JavaScript
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0011-container-with-most-water/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0088-merge-sorted-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0088-merge-sorted-array/) | Easy |
@@ -291,6 +293,7 @@ My daily LeetCode problem-solving journey using JavaScript
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0011-container-with-most-water/) | Medium |
 | [0561-array-partition](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0561-array-partition/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0976-largest-perimeter-triangle/) | Easy |
 ## Polygons
