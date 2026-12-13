@@ -73,6 +73,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0350-intersection-of-two-arrays-ii](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0383-ransom-note](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [0409-longest-palindrome](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0409-longest-palindrome/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0525-contiguous-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0560-subarray-sum-equals-k/) | Medium |
@@ -128,6 +129,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0344-reverse-string](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0344-reverse-string/) | Easy |
 | [0383-ransom-note](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [0409-longest-palindrome](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0409-longest-palindrome/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0557-reverse-words-in-a-string-iii](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
@@ -298,6 +300,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0011-container-with-most-water/) | Medium |
+| [0409-longest-palindrome](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0409-longest-palindrome/) | Easy |
 | [0561-array-partition](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0561-array-partition/) | Easy |
 | [0605-can-place-flowers](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0605-can-place-flowers/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0976-largest-perimeter-triangle/) | Easy |
