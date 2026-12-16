@@ -50,6 +50,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [1331-rank-transform-of-an-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
+| [1480-running-sum-of-1d-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
 | [1636-sort-array-by-increasing-frequency](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1637-widest-vertical-area-between-two-points-containing-no-points](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1637-widest-vertical-area-between-two-points-containing-no-points/) | Easy |
@@ -284,6 +285,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0930-binary-subarrays-with-sum](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1480-running-sum-of-1d-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1732-find-the-highest-altitude/) | Easy |
 ## Merge Sort
 | Problem Name | Difficulty |
