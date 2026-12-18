@@ -52,6 +52,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
+| [1512-number-of-good-pairs](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1636-sort-array-by-increasing-frequency](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1637-widest-vertical-area-between-two-points-containing-no-points](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1637-widest-vertical-area-between-two-points-containing-no-points/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1732-find-the-highest-altitude/) | Easy |
@@ -89,6 +90,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [1207-unique-number-of-occurrences](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1331-rank-transform-of-an-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+| [1512-number-of-good-pairs](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1636-sort-array-by-increasing-frequency](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1657-determine-if-two-strings-are-close](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 ## Sorting
@@ -157,6 +159,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0383-ransom-note](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [1512-number-of-good-pairs](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1657-determine-if-two-strings-are-close](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
@@ -194,6 +197,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0202-happy-number](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0202-happy-number/) | Easy |
 | [0268-missing-number](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0268-missing-number/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0976-largest-perimeter-triangle/) | Easy |
+| [1512-number-of-good-pairs](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1512-number-of-good-pairs/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
