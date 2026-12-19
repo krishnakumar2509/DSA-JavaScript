@@ -37,6 +37,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0605-can-place-flowers](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0605-can-place-flowers/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0724-find-pivot-index](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0724-find-pivot-index/) | Easy |
+| [0860-lemonade-change](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0860-lemonade-change/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0912-sort-an-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0912-sort-an-array/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0930-binary-subarrays-with-sum/) | Medium |
@@ -329,6 +330,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0455-assign-cookies](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0455-assign-cookies/) | Easy |
 | [0561-array-partition](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0561-array-partition/) | Easy |
 | [0605-can-place-flowers](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0605-can-place-flowers/) | Easy |
+| [0860-lemonade-change](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0860-lemonade-change/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0976-largest-perimeter-triangle/) | Easy |
 ## Polygons
 | Problem Name | Difficulty |
