@@ -29,6 +29,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0349-intersection-of-two-arrays](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
+| [0455-assign-cookies](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0455-assign-cookies/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0525-contiguous-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0560-subarray-sum-equals-k/) | Medium |
@@ -108,6 +109,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0349-intersection-of-two-arrays](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [0455-assign-cookies](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0455-assign-cookies/) | Easy |
 | [0561-array-partition](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0561-array-partition/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0912-sort-an-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0912-sort-an-array/) | Medium |
@@ -188,6 +190,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0349-intersection-of-two-arrays](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0392-is-subsequence](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0392-is-subsequence/) | Easy |
+| [0455-assign-cookies](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0455-assign-cookies/) | Easy |
 | [0557-reverse-words-in-a-string-iii](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0844-backspace-string-compare](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0844-backspace-string-compare/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0905-sort-array-by-parity/) | Easy |
@@ -231,6 +234,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0056-merge-intervals/) | Medium |
+| [0455-assign-cookies](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0455-assign-cookies/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1122-relative-sort-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1122-relative-sort-array/) | Easy |
 ## Trie
@@ -322,6 +326,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0011-container-with-most-water/) | Medium |
 | [0409-longest-palindrome](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0409-longest-palindrome/) | Easy |
+| [0455-assign-cookies](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0455-assign-cookies/) | Easy |
 | [0561-array-partition](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0561-array-partition/) | Easy |
 | [0605-can-place-flowers](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0605-can-place-flowers/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0976-largest-perimeter-triangle/) | Easy |
