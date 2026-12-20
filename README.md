@@ -14,6 +14,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0049-group-anagrams](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0049-group-anagrams/) | Medium |
 | [0056-merge-intervals](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0056-merge-intervals/) | Medium |
 | [0057-insert-interval](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0057-insert-interval/) | Medium |
+| [0075-sort-colors](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0088-merge-sorted-array/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0128-longest-consecutive-sequence/) | Medium |
@@ -101,6 +102,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0049-group-anagrams/) | Medium |
 | [0056-merge-intervals](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0056-merge-intervals/) | Medium |
+| [0075-sort-colors](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0088-merge-sorted-array/) | Easy |
 | [0169-majority-element](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0217-contains-duplicate/) | Easy |
@@ -181,6 +183,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0011-container-with-most-water](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0011-container-with-most-water/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0075-sort-colors](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0125-valid-palindrome/) | Easy |
 | [0151-reverse-words-in-a-string](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0151-reverse-words-in-a-string/) | Medium |
@@ -235,6 +238,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0056-merge-intervals](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0056-merge-intervals/) | Medium |
+| [0075-sort-colors](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0075-sort-colors/) | Medium |
 | [0455-assign-cookies](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0455-assign-cookies/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1122-relative-sort-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1122-relative-sort-array/) | Easy |
@@ -320,6 +324,7 @@ My daily LeetCode problem-solving journey using JavaScript
 ## Bubble Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0075-sort-colors](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0075-sort-colors/) | Medium |
 | [1051-height-checker](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1051-height-checker/) | Easy |
 | [1122-relative-sort-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1122-relative-sort-array/) | Easy |
 ## Greedy
