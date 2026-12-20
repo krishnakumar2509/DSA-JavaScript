@@ -60,6 +60,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [1636-sort-array-by-increasing-frequency](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1637-widest-vertical-area-between-two-points-containing-no-points](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1637-widest-vertical-area-between-two-points-containing-no-points/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1732-find-the-highest-altitude/) | Easy |
+| [2418-sort-the-people](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/2418-sort-the-people/) | Easy |
 | [2574-left-and-right-sum-differences](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/2574-left-and-right-sum-differences/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -97,6 +98,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [1512-number-of-good-pairs](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1636-sort-array-by-increasing-frequency](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1657-determine-if-two-strings-are-close](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
+| [2418-sort-the-people](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/2418-sort-the-people/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -128,6 +130,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [1636-sort-array-by-increasing-frequency](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1637-widest-vertical-area-between-two-points-containing-no-points](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1637-widest-vertical-area-between-two-points-containing-no-points/) | Easy |
 | [1657-determine-if-two-strings-are-close](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
+| [2418-sort-the-people](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/2418-sort-the-people/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -152,6 +155,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [1657-determine-if-two-strings-are-close](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
+| [2418-sort-the-people](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/2418-sort-the-people/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
