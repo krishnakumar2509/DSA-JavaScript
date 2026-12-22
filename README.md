@@ -32,6 +32,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0455-assign-cookies](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0455-assign-cookies/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0485-max-consecutive-ones/) | Easy |
+| [0506-relative-ranks](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0506-relative-ranks/) | Easy |
 | [0525-contiguous-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0561-array-partition](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0561-array-partition/) | Easy |
@@ -118,6 +119,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0350-intersection-of-two-arrays-ii](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0455-assign-cookies](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0455-assign-cookies/) | Easy |
+| [0506-relative-ranks](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0506-relative-ranks/) | Easy |
 | [0561-array-partition](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0561-array-partition/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0912-sort-an-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0912-sort-an-array/) | Medium |
@@ -285,6 +287,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0451-sort-characters-by-frequency/) | Medium |
+| [0506-relative-ranks](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0506-relative-ranks/) | Easy |
 | [0912-sort-an-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0912-sort-an-array/) | Medium |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 ## Bucket Sort
