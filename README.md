@@ -51,6 +51,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [1122-relative-sort-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1122-relative-sort-array/) | Easy |
 | [1200-minimum-absolute-difference](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1200-minimum-absolute-difference/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1207-unique-number-of-occurrences/) | Easy |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1331-rank-transform-of-an-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1331-rank-transform-of-an-array/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
@@ -213,6 +214,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0202-happy-number](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0202-happy-number/) | Easy |
 | [0268-missing-number](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0268-missing-number/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0976-largest-perimeter-triangle/) | Easy |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1512-number-of-good-pairs/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
