@@ -10,6 +10,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0011-container-with-most-water](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0011-container-with-most-water/) | Medium |
 | [0014-longest-common-prefix](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0014-longest-common-prefix/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0035-search-insert-position](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0035-search-insert-position/) | Easy |
 | [0036-valid-sudoku](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0036-valid-sudoku/) | Medium |
 | [0049-group-anagrams](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0049-group-anagrams/) | Medium |
 | [0056-merge-intervals](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0056-merge-intervals/) | Medium |
@@ -222,6 +223,7 @@ My daily LeetCode problem-solving journey using JavaScript
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0035-search-insert-position](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0035-search-insert-position/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0268-missing-number](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0268-missing-number/) | Easy |
