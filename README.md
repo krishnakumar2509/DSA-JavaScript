@@ -216,6 +216,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0013-roman-to-integer/) | Easy |
+| [0069-sqrtx](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0069-sqrtx/) | Easy |
 | [0202-happy-number](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0202-happy-number/) | Easy |
 | [0268-missing-number](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0268-missing-number/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0976-largest-perimeter-triangle/) | Easy |
@@ -225,6 +226,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0035-search-insert-position/) | Easy |
+| [0069-sqrtx](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0069-sqrtx/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0268-missing-number](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0268-missing-number/) | Easy |
@@ -369,4 +371,8 @@ My daily LeetCode problem-solving journey using JavaScript
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0844-backspace-string-compare](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0844-backspace-string-compare/) | Easy |
+## Newton's Method
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0069-sqrtx](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0069-sqrtx/) | Easy |
 <!---LeetCode Topics End-->
