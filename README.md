@@ -44,6 +44,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0724-find-pivot-index](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0724-find-pivot-index/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0860-lemonade-change](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0860-lemonade-change/) | Easy |
+| [0875-koko-eating-bananas](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0912-sort-an-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0912-sort-an-array/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0930-binary-subarrays-with-sum/) | Medium |
@@ -236,6 +237,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0350-intersection-of-two-arrays-ii](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0704-binary-search](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0704-binary-search/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
+| [0875-koko-eating-bananas](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
