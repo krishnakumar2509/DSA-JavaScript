@@ -64,6 +64,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [1480-running-sum-of-1d-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1512-number-of-good-pairs/) | Easy |
+| [1539-kth-missing-positive-number](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1636-sort-array-by-increasing-frequency](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1637-widest-vertical-area-between-two-points-containing-no-points](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1637-widest-vertical-area-between-two-points-containing-no-points/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1672-richest-customer-wealth/) | Easy |
@@ -239,6 +240,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0744-find-smallest-letter-greater-than-target](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1539-kth-missing-positive-number](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1539-kth-missing-positive-number/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
