@@ -4,14 +4,18 @@
  * @return {number}
  */
 var findKthPositive = function(arr, k) {
-    let left = 1;
-   
-    const smallK = [];
-    while(smallK.length < k){
-        if(!arr.includes(left)){
-            smallK.push(left);
+    let low = 0;
+    let high = arr.length;
+
+    while(low < high){
+        const mid = Math.floor((low+high)/2);
+        const missing = arr[mid] - (mid+1);
+        if(missing < k){
+            low = mid+1;
         }
-        left++;
+        else{
+            high = mid ;
+        }
     }
-    return smallK.pop();
+    return low+k;
 };
