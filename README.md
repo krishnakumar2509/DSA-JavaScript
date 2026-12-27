@@ -31,6 +31,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0347-top-k-frequent-elements](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0414-third-maximum-number](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0414-third-maximum-number/) | Easy |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0455-assign-cookies](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0455-assign-cookies/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0485-max-consecutive-ones/) | Easy |
@@ -123,6 +124,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0347-top-k-frequent-elements](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0414-third-maximum-number](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0414-third-maximum-number/) | Easy |
 | [0451-sort-characters-by-frequency](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0455-assign-cookies](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0455-assign-cookies/) | Easy |
 | [0506-relative-ranks](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0506-relative-ranks/) | Easy |
