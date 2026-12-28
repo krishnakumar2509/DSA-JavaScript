@@ -37,6 +37,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0485-max-consecutive-ones](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0506-relative-ranks](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0506-relative-ranks/) | Easy |
 | [0525-contiguous-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0525-contiguous-array/) | Medium |
+| [0540-single-element-in-a-sorted-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0561-array-partition](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0561-array-partition/) | Easy |
 | [0605-can-place-flowers](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0605-can-place-flowers/) | Easy |
@@ -239,6 +240,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0278-first-bad-version](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0278-first-bad-version/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
+| [0540-single-element-in-a-sorted-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0704-binary-search](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0704-binary-search/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0875-koko-eating-bananas/) | Medium |
