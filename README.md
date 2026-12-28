@@ -18,6 +18,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0057-insert-interval](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0057-insert-interval/) | Medium |
 | [0075-sort-colors](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0088-merge-sorted-array/) | Easy |
+| [0118-pascals-triangle](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0118-pascals-triangle/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
@@ -194,6 +195,7 @@ My daily LeetCode problem-solving journey using JavaScript
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0118-pascals-triangle](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0118-pascals-triangle/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0392-is-subsequence](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0392-is-subsequence/) | Easy |
 ## Two Pointers
