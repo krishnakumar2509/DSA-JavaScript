@@ -155,6 +155,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0003-longest-substring-without-repeating-characters](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0013-roman-to-integer](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0013-roman-to-integer/) | Easy |
 | [0014-longest-common-prefix](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0014-longest-common-prefix/) | Easy |
+| [0020-valid-parentheses](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0020-valid-parentheses/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0049-group-anagrams](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0049-group-anagrams/) | Medium |
 | [0125-valid-palindrome](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0125-valid-palindrome/) | Easy |
@@ -384,6 +385,7 @@ My daily LeetCode problem-solving journey using JavaScript
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0020-valid-parentheses](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0020-valid-parentheses/) | Easy |
 | [0844-backspace-string-compare](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0844-backspace-string-compare/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 ## Simulation
@@ -402,4 +404,8 @@ My daily LeetCode problem-solving journey using JavaScript
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0881-boats-to-save-people](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0881-boats-to-save-people/) | Medium |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0020-valid-parentheses/) | Easy |
 <!---LeetCode Topics End-->
