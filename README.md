@@ -16,6 +16,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0049-group-anagrams](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0049-group-anagrams/) | Medium |
 | [0056-merge-intervals](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0056-merge-intervals/) | Medium |
 | [0057-insert-interval](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0057-insert-interval/) | Medium |
+| [0066-plus-one](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0066-plus-one/) | Easy |
 | [0075-sort-colors](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0088-merge-sorted-array/) | Easy |
 | [0118-pascals-triangle](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0118-pascals-triangle/) | Easy |
@@ -230,6 +231,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0013-roman-to-integer/) | Easy |
+| [0066-plus-one](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0066-plus-one/) | Easy |
 | [0069-sqrtx](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0069-sqrtx/) | Easy |
 | [0202-happy-number](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0202-happy-number/) | Easy |
 | [0268-missing-number](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0268-missing-number/) | Easy |
