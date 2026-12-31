@@ -202,6 +202,7 @@ My daily LeetCode problem-solving journey using JavaScript
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0070-climbing-stairs](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0070-climbing-stairs/) | Easy |
 | [0118-pascals-triangle](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0118-pascals-triangle/) | Easy |
 | [0119-pascals-triangle-ii](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
@@ -235,6 +236,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0013-roman-to-integer](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0013-roman-to-integer/) | Easy |
 | [0066-plus-one](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0066-plus-one/) | Easy |
 | [0069-sqrtx](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0069-sqrtx/) | Easy |
+| [0070-climbing-stairs](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0070-climbing-stairs/) | Easy |
 | [0202-happy-number](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0202-happy-number/) | Easy |
 | [0268-missing-number](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0268-missing-number/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0976-largest-perimeter-triangle/) | Easy |
@@ -412,4 +414,8 @@ My daily LeetCode problem-solving journey using JavaScript
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0020-valid-parentheses/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0070-climbing-stairs/) | Easy |
 <!---LeetCode Topics End-->
