@@ -69,6 +69,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1480-running-sum-of-1d-array/) | Easy |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1482-minimum-number-of-days-to-make-m-bouquets/) | Medium |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1502-can-make-arithmetic-progression-from-sequence/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1539-kth-missing-positive-number](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1539-kth-missing-positive-number/) | Easy |
@@ -262,6 +263,7 @@ My daily LeetCode problem-solving journey using JavaScript
 | [0744-find-smallest-letter-greater-than-target](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1482-minimum-number-of-days-to-make-m-bouquets/) | Medium |
 | [1539-kth-missing-positive-number](https://github.com/krishnakumar2509/DSA-JavaScript/tree/main/1539-kth-missing-positive-number/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
